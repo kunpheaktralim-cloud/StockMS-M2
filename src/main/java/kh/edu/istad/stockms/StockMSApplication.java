@@ -13,5 +13,5 @@ public class StockMSApplication {
     public static void main(String[] args) {
         SpringApplication.run(StockMSApplication.class, args);
     }
-
+    
 }
