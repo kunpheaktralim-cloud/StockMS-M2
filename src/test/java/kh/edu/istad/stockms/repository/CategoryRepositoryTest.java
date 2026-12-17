@@ -1,7 +1,6 @@
-package kh.edu.istad.restapi.repository;
+package kh.edu.istad.stockms.repository;
 
 import kh.edu.istad.stockms.model.Category;
-import kh.edu.istad.stockms.repository.CategoryRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
